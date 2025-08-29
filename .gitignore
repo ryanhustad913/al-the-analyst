@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+ideas_log.csv
+glossary_backups/
+.venv/

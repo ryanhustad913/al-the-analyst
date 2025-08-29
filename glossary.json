@@ -1,0 +1,152 @@
+[
+  {
+    "term": "EPS",
+    "acronym": "EPS",
+    "definition": "Earnings Per Share — company profit divided by shares outstanding."
+  },
+  {
+    "term": "P/E Ratio",
+    "acronym": "PE",
+    "definition": "Price‑to‑Earnings — stock price divided by EPS."
+  },
+  {
+    "term": "PEG Ratio",
+    "acronym": "PEG",
+    "definition": "P/E divided by earnings growth rate; growth‑adjusted valuation."
+  },
+  {
+    "term": "Price‑to‑Sales",
+    "acronym": "P/S",
+    "definition": "Market cap divided by revenue; sales‑based valuation."
+  },
+  {
+    "term": "Price‑to‑Book",
+    "acronym": "P/B",
+    "definition": "Market value vs book value of equity."
+  },
+  {
+    "term": "Return on Equity",
+    "acronym": "ROE",
+    "definition": "Net income divided by shareholders’ equity."
+  },
+  {
+    "term": "Return on Assets",
+    "acronym": "ROA",
+    "definition": "Net income divided by total assets."
+  },
+  {
+    "term": "EBITDA",
+    "acronym": "EBITDA",
+    "definition": "Earnings before interest, taxes, depreciation, amortization."
+  },
+  {
+    "term": "Free Cash Flow",
+    "acronym": "FCF",
+    "definition": "Operating cash flow minus capital expenditures."
+  },
+  {
+    "term": "Beta",
+    "acronym": "Beta",
+    "definition": "Stock’s volatility relative to the market (1.0 ≈ market)."
+  },
+  {
+    "term": "Dividend Yield",
+    "acronym": "Yield",
+    "definition": "Annual dividend per share divided by price."
+  },
+  {
+    "term": "Ex‑Dividend Date",
+    "acronym": "Ex‑Date",
+    "definition": "Date you must own the stock before to receive the dividend."
+  },
+  {
+    "term": "SMA",
+    "acronym": "SMA",
+    "definition": "Simple Moving Average — mean price over N periods."
+  },
+  {
+    "term": "EMA",
+    "acronym": "EMA",
+    "definition": "Exponential Moving Average — weighted more to recent prices."
+  },
+  {
+    "term": "RSI",
+    "acronym": "RSI",
+    "definition": "Relative Strength Index — momentum oscillator (0–100)."
+  },
+  {
+    "term": "MACD",
+    "acronym": "MACD",
+    "definition": "Moving Average Convergence Divergence — trend/momentum indicator."
+  },
+  {
+    "term": "Bollinger Bands",
+    "acronym": "BB",
+    "definition": "Moving average with ±2 standard deviation bands; volatility gauge."
+  },
+  {
+    "term": "Support",
+    "acronym": "support",
+    "definition": "A price level where demand may pause a downtrend."
+  },
+  {
+    "term": "Resistance",
+    "acronym": "resistance",
+    "definition": "A price level where supply may pause an uptrend."
+  },
+  {
+    "term": "VWAP",
+    "acronym": "VWAP",
+    "definition": "Average price weighted by volume intraday."
+  },
+  {
+    "term": "ATR",
+    "acronym": "ATR",
+    "definition": "Average range a stock moves over a period; volatility."
+  },
+  {
+    "term": "Call Option",
+    "acronym": "Call",
+    "definition": "Right (not obligation) to buy shares at the strike before expiry."
+  },
+  {
+    "term": "Put Option",
+    "acronym": "Put",
+    "definition": "Right (not obligation) to sell shares at the strike before expiry."
+  },
+  {
+    "term": "Implied Volatility",
+    "acronym": "IV",
+    "definition": "Volatility implied by option prices; higher IV means pricier options."
+  },
+  {
+    "term": "IV Rank",
+    "acronym": "IVR",
+    "definition": "Where current IV sits vs its 1‑year range (0–100)."
+  },
+  {
+    "term": "Delta",
+    "acronym": "Delta",
+    "definition": "Change in option price for a $1 stock move."
+  },
+  {
+    "term": "Gamma",
+    "acronym": "Gamma",
+    "definition": "Change in delta per $1 stock move."
+  },
+  {
+    "term": "Theta",
+    "acronym": "Theta",
+    "definition": "Time decay — option value lost per day."
+  },
+  {
+    "term": "Vega",
+    "acronym": "Vega",
+    "definition": "Change in option price for a 1% IV change."
+  },
+  {
+    "term": "Rho",
+    "acronym": "Rho",
+    "definition": "Sensitivity to interest rates."
+  }
+]
